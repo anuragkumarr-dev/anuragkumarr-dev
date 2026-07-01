@@ -21,7 +21,7 @@ and civic-tech applications of AI.
 ## 📌 Snapshot
 
 - 🎓 B.Tech in Electronics & Communication Engineering (VLSI), **National Institute of Technology, Patna**
-- 🏆 State Rank 3, National Level Science Talent Search Examination
+- 🏆 State Rank 3, **NSTSE**(National Level Science Talent Search Examination)
 - 🥈 Rank 4 in CBDE workshop (out of 20+ competing teams)
 - 🗣️ Founder & Coordinator, **SAMVAD Club** — a student community for communication & debate skills
 
@@ -29,11 +29,11 @@ and civic-tech applications of AI.
 
 ## 🛠️ What I Work With
 
-**Programming:** C, C++, Data Structures & Algorithms
-**Hardware:** Arduino, ESP32, ESP-CAM, Motor Drivers, Sensors, VLSI fundamentals
-**Wireless & Networking:** ESP-NOW, LoRa, Wi-Fi Mesh Networking
-**Tools:** MS Excel, MS Word, MS PowerPoint, Canva
-**Soft Skills:** Public Speaking, Leadership, Strategic Planning, Debating
+- **Programming:** C, C++, Data Structures & Algorithms
+- **Hardware:** Arduino, ESP32, ESP-CAM, Motor Drivers, Sensors, VLSI fundamentals
+- **Wireless & Networking:** ESP-NOW, LoRa, Wi-Fi Mesh Networking
+- **Tools:** MS Excel, MS Word, MS PowerPoint, Canva
+- **Soft Skills:** Public Speaking, Leadership, Strategic Planning, Debating
 
 ---
 
@@ -43,8 +43,6 @@ and civic-tech applications of AI.
 |---|---|---|
 | **Smart Touch Switch (DEW-4)** | Wireless home automation system removing dependency on a central Wi-Fi router; touch-sensitive interfaces for energy-efficient appliance control; currently extending range with LoRa | ESP-NOW, ESP32, Mesh Networking |
 | **ZeroDust AI** | Team-built AI system monitoring social media for civic complaints in India, bridging the gap between citizens and local government bodies | AI/NLP, Team of 4 |
-
-*(Add a repo link in front of each project name once they're pushed to GitHub — e.g. `[Smart Touch Switch](https://github.com/anuragkumarr-dev/smart-touch-switch)`)*
 
 ---
 
